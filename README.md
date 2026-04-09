@@ -29,9 +29,9 @@
   - 1/2 Theory: presentation of a real case-study (the [PolyDeep project](https://polydeep.org/))
   - 1/2 Project: Session IV
 - Day 7 (29.03.2026):
-    - Project: Session III
+    - Project: Session V
 - Day 8 (30.03.2026):
-    - Project Session: IV (with results presentation [HITO-2](PROJECT.md))
+    - Project Session: VI (with results presentation [HITO-2](PROJECT.md))
 
 # Practice
 
