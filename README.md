@@ -16,7 +16,7 @@
 
 - Day 3 (20.04.2026):
   - Practice: Hands-On (Machine Learning Basics in Python with scikit-learn Part I)
-- Day 4 (21.02.2025):
+- Day 4 (21.04.2025):
   - 2/3 Practice: Hands-On (Machine Learning Basics in Python with scikit-learn Part II)
   - 1/3 Practical tips for Machine Learning
 
@@ -25,12 +25,12 @@
 - Day 5 (27.04.2026): 
   - 2/3 Theory
   - 1/3 Project: Session III (with problem and dataset presentation [HITO-1](PROJECT.md))
-- Day 6 (28.03.2026):
+- Day 6 (28.04.2026):
   - 1/2 Theory: presentation of a real case-study (the [PolyDeep project](https://polydeep.org/))
   - 1/2 Project: Session IV
-- Day 7 (29.03.2026):
+- Day 7 (29.04.2026):
     - Project: Session V
-- Day 8 (30.03.2026):
+- Day 8 (30.04.2026):
     - Project Session: VI (with results presentation [HITO-2](PROJECT.md))
 
 # Practice
